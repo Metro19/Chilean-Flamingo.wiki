@@ -7,15 +7,15 @@ The command /save_channel will allow the user to save the channel conversation t
 
 Your discord messages will go from this:
 
-![Screenshot 2022-02-27 004427](https://user-images.githubusercontent.com/98333647/155869927-c1a56513-ed3c-4c25-8cfc-aeb44a71b77f.png)
+<img src="https://user-images.githubusercontent.com/98333647/155869927-c1a56513-ed3c-4c25-8cfc-aeb44a71b77f.png" width="700" height="350">
 
 After you run the command you will get the message:
 
-![Screenshot 2022-02-27 004754](https://user-images.githubusercontent.com/98333647/155869965-e830a154-8541-4766-b356-a56f2d635b12.png)
+<img src="https://user-images.githubusercontent.com/98333647/155869965-e830a154-8541-4766-b356-a56f2d635b12.png"  width="700" height="170">
 
 And you will get a google doc that shows your conversation:
 
-![Screenshot 2022-02-27 004929](https://user-images.githubusercontent.com/98333647/155869993-d892e634-06df-437d-b72b-3225c2158fbb.png)
+<img src="https://user-images.githubusercontent.com/98333647/155869993-d892e634-06df-437d-b72b-3225c2158fbb.png" width ="700" height ="310">
 
 
 
