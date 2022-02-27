@@ -8,3 +8,4 @@ This bot is capable of:
 * Sending a direct message to individuals in a role
 * Create meetings
 * Reserve channels for meetings
+* Take in Discord Ids from google sheets
